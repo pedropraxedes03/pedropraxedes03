@@ -3,12 +3,12 @@
 # Pedro Praxedes
 
 ### Software Developer & Computer Science Instructor  
-**M.Sc. Student in Computer Science (UEL) | Database Specialist | Oracle APEX Certified | English B2 (TOEIC 875/990)**
+**M.Sc. Student in Computer Science (UEL) | Database Specialist | Oracle APEX Certified | English B2/C1 (TOEIC L&R 875 · Writing C1)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fpedropraxedes03-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedropraxedes03)
 [![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-CNPq-003366?style=flat-square)](http://lattes.cnpq.br/6198942385509678)
 [![Oracle Certified](https://img.shields.io/badge/Oracle_APEX-Certified_Professional_(1Z0--771)-C74634?style=flat-square&logo=oracle&logoColor=white)](#forma%C3%A7%C3%A3o-acad%C3%AAmica--certifica%C3%B5es--education--certifications)
-[![TOEIC B2](https://img.shields.io/badge/English_CEFR_B2-TOEIC_875%2F990-146C54?style=flat-square)](#forma%C3%A7%C3%A3o-acad%C3%AAmica--certifica%C3%B5es--education--certifications)
+[![TOEIC B2/C1](https://img.shields.io/badge/TOEIC-L%26R_875_(B2)_%C2%B7_Writing_23%2F25_(C1)-146C54?style=flat-square)](#forma%C3%A7%C3%A3o-acad%C3%AAmica--certifica%C3%B5es--education--certifications)
 
 </div>
 
@@ -47,4 +47,4 @@
 - **Bacharelado em Ciência da Computação** (*B.Sc. in Computer Science*) — **UNESPAR**
 - **Licenciatura em Matemática** (*Teaching Degree in Mathematics*) — **UniPlena**
 - **Especializações Lato Sensu:** Banco de Dados — 700h (**FAAL**) · Métodos e Técnicas de Ensino (**UTFPR**) · Docência do Ensino Superior & Coordenação Pedagógica (**UniPlena**)
-- **Certificações Oficiais:** **Oracle APEX Cloud Developer Certified Professional** (`1Z0-771`) · **TOEIC Listening & Reading `875 / 990`** (*CEFR B2*)
+- **Certificações Oficiais:** **Oracle APEX Cloud Developer Certified Professional** (`1Z0-771`) · **TOEIC Listening & Reading `875 / 990`** (*CEFR B2*) · **TOEIC Link Speaking & Writing `21 / 25`** (*CEFR B2 Overall · Writing `23/25` CEFR C1 · Speaking `19/25` CEFR B2*)
